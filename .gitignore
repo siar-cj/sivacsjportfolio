@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Except these files/folders
+!.gitignore
+!dist/
+!dist/**
+
+# Optional: if you have a README or license
+!README.md
+!LICENSE
